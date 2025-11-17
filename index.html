@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body, html {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- EMBED DO TYPEFORM -->
+<iframe
+  id="typeform"
+  src="https://form.typeform.com/to/qvqAJ9Ek"
+  data-tf-redirect-target="_top">
+</iframe>
+
+<script>
+// Detecta envio do Typeform e redireciona automaticamente
+window.addEventListener("message", function(event) {
+  if (event.data.type === "form-submit") {
+    window.location.href = "https://pay.hotmart.com/M102940401L?off=ryqermr3&hotfeature=51&_hi=eyJjaWQiOiIxNzYyOTcxMjM3MTk0NjYxNjUwNTE2MTI3NDgxMjAwIiwiYmlkIjoiMTc2Mjk3MTIzNzE5NDY2MTY1MDUxNjEyNzQ4MTIwMCIsInNpZCI6IjZjYjRiOTQwMDkwMTQ3MDNiNzRkZGM2ZjVjMWM0Y2M2In0=.1763216520485&bid=1763216522554";
+  }
+});
+</script>
+
+<script src="https://embed.typeform.com/next/embed.js"></script>
+
+</body>
+</html>
